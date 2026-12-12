@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roughly — A simple meal tracker for iPhone</title>
+  <meta name="description" content="Tap Good, Meh, or Bad after a meal. See how your week went without counting calories.">
+  <link rel="icon" href="./assets/icon.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html"><img src="./assets/icon.png" alt="">Roughly</a>
+    <nav aria-label="Main"><a href="./support/index.html">Support</a><a href="./privacy/index.html">Privacy</a></nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div>
+        <h1>How’s your diet<br>going, <em>roughly?</em></h1>
+        <p class="intro">After a meal, tap Good, Meh, or Bad. You decide what counts. Roughly keeps track so you can see how your week went.</p>
+        <p class="intro">No calorie math. No need to remember what you had for lunch on Tuesday.</p>
+        <p class="release">Coming soon to iPhone · $2.99</p>
+        <small>Pay once. No account, ads, or tracking.</small>
+      </div>
+      <figure>
+        <div aria-live="polite">
+          <img class="phone" src="assets/01-log.png" alt="Log screen with three meal ratings and a seven-day verdict of Pretty good.">
+        </div>
+        <div class="choices" role="group" aria-label="App screenshots" hidden>
+          <button aria-pressed="true" data-src="assets/01-log.png" data-description="Log screen with three meal ratings and a seven-day verdict of Pretty good.">Log</button>
+          <button aria-pressed="false" data-src="assets/02-trends.png" data-description="Trends shows a line over time and a breakdown of ratings by week.">Trends</button>
+          <button aria-pressed="false" data-src="assets/03-heatmap.png" data-description="A calendar of colored squares shows how each day went.">Calendar</button>
+        </div>
+      </figure>
+    </div>
+    <script src="gallery.js"></script>
+  </main>
+  <footer>
+    <span>© Andrew Huth</span>
+    <a href="mailto:support@huth.me">support@huth.me</a>
+  </footer>
+</body>
+</html>
